@@ -14,7 +14,7 @@ function Hero() {
         </div>
       ) : (
         <img
-          src="/profile.jpeg"
+          src="/Headshot.jpeg"
           alt="Alejandro Torres"
           onError={() => setImageFailed(true)}
           className="h-32 w-32 rounded-full object-cover ring-[6px] ring-indigo-300 shadow-md dark:ring-indigo-500/60"
