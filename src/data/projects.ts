@@ -28,7 +28,7 @@ export const projects: Project[] = [
     repoUrl: 'https://github.com/atorres502/Atelier',
   },
   {
-    title: 'Compiler Project',
+    title: 'End to End Compiler in C++',
     description:
       'An end-to-end language processor in C++ that tokenizes, parses, validates, and executes programs written in a custom language, averaging ~8ms runtime. Includes a custom lexical analyzer, a syntax/semantic analysis layer enforcing structural and scope validation, and an interpreter backend that evaluates parsed program logic.',
     tech: ['C++'],
@@ -45,4 +45,14 @@ export const projects: Project[] = [
     image: '/social-media-simulation.png',
     repoUrl: 'https://github.com/atorres502/Social-Media-Simulation',
   },
+  {
+    title: 'Home Lab Server',
+    description:
+      'A Self-Hosted Home Server & Containerized Media/Bot Infrastructure. Built on debian Linux with CasaOS running on top. Containerized services include: Jellyfin, and a Discord Bot. The server is managed via SSH and a web-based terminal. The live demo is the current status of the server.',
+    tech: ['Debian Linux', 'CasaOS', 'Docker', 'Discord.py'],
+    dates: 'October 2025 – Present',
+    image: '/home-lab-server.png',
+    liveUrl: 'https://debianmediaserver.tailcb49fc.ts.net/',
+    repoUrl: 'https://github.com/atorres502/homelab',
+  }
 ]
