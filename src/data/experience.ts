@@ -10,8 +10,8 @@ export const experience: ExperienceItem[] = [
   {
     role: 'B.S. in Computer Science',
     org: 'Aurora University',
-    dates: 'Expected Dec 2026',
+    dates: 'Dec 2026',
     bullets: [],
-    gpa: '3.625/4.0',
+    gpa: '3.7/4.0',
   },
 ]

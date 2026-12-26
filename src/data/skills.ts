@@ -9,6 +9,8 @@ export const skills: Skill[] = [
   { name: 'Python', category: 'Languages' },
   { name: 'JavaScript', category: 'Languages' },
   { name: 'TypeScript', category: 'Languages' },
+  {name: 'SQL', category: 'Languages' },
+  {name: 'C' , category: 'Languages' },
   { name: 'Django', category: 'Frameworks & Libraries' },
   { name: 'Django-ninja', category: 'Frameworks & Libraries' },
   { name: 'React', category: 'Frameworks & Libraries' },
@@ -21,7 +23,13 @@ export const skills: Skill[] = [
   { name: 'OpenAI API', category: 'Tools & Platforms' },
   { name: 'Kali Linux', category: 'Tools & Platforms' },
   { name: 'CCleaner', category: 'Tools & Platforms' },
-  { name: 'Postman', category: 'Tools & Platforms' }
+  { name: 'Postman', category: 'Tools & Platforms' },
+  { name: 'Docker', category: 'Tools & Platforms' },
+  { name: 'Debian Linux', category: 'Tools & Platforms' },
+  { name: 'CasaOS', category: 'Tools & Platforms' },
+  { name: 'Discord.py', category: 'Tools & Platforms' },
+  { name: 'GPIO', category: 'Tools & Platforms' },
+  { name: 'evdev', category: 'Tools & Platforms' }
 ]
 
 export interface CourseworkItem {

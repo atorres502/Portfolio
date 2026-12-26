@@ -50,9 +50,18 @@ export const projects: Project[] = [
     description:
       'A Self-Hosted Home Server & Containerized Media/Bot Infrastructure. Built on debian Linux with CasaOS running on top. Containerized services include: Jellyfin, and a Discord Bot. The server is managed via SSH and a web-based terminal. The live demo is the current status of the server.',
     tech: ['Debian Linux', 'CasaOS', 'Docker', 'Discord.py'],
-    dates: 'October 2025 – Present',
+    dates: 'October 2026 – Present',
     image: '/home-lab-server.png',
     liveUrl: 'https://debianmediaserver.tailcb49fc.ts.net/',
     repoUrl: 'https://github.com/atorres502/homelab',
+  },
+  {
+    title: 'Raspberry Pi Game Controller',
+    description:
+      'A custom game controller built with a Raspberry Pi. Uses GPIO pins to read button inputs and the evdev library to emulate keyboard events, allowing it to function as a game controller for various applications.',
+    tech: ['Raspberry Pi', 'Python', 'GPIO', 'evdev'],
+    dates: 'October 2026 – Present',
+    image: '/raspberry-pi-game-controller.png',
+    repoUrl: 'https://github.com/atorres502/Raspberry-Pi-Handheld-Project',
   }
 ]

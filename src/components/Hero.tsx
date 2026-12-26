@@ -30,12 +30,12 @@ function Hero() {
         Open to Software Engineering internships & new-grad roles
       </span>
       <p className="mt-6 max-w-2xl text-slate-600 dark:text-slate-400">
-        I'm a Computer Science student at Aurora University who likes building
-        things end-to-end; from a Django/React platform that generates
-        AI-personalized art curriculums, to a C++ compiler that parses and
-        runs its own custom language. I care about writing code that's fast,
-        testable, and doesn't fall over under load. I'm drawn to
-        work that has a genuine, positive impact on people's lives.
+        I'm a Computer Science graduate from Aurora University passionate about building reliable,
+         well-engineered software across the stack. 
+         My core projects range from developing a full-stack AI art curriculum platform to 
+         architecting a custom C++ compiler from scratch. Outside of formal coursework, 
+         I love tinkering with hardware and infrastructure—running a self-hosted Debian home 
+         lab just for the fun of solving real-world systems problems.
       </p>
     </section>
   )
